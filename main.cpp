@@ -9,7 +9,7 @@ const int LIGHT_THRESHOLD = 2000;
  
 // Temperature and humidity sensor 
 #define DHTPIN 14 
-#define DHTTYPE DHT22 
+#define DHTTYPE DHT22
  
 #define SERVO_PIN 19 
  
